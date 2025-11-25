@@ -1,0 +1,5 @@
+Este é um projeto simples que demonstra a integração de sistemas de IA (OpenAI API) para criar um assistente de perguntas frequentes (FAQ) que responde estritamente a um contexto pré-definido. O objetivo é mostrar a aplicação prática de IA em automação e extração de conhecimento.
+
+O assistente foi desenvolvido para simular a criação de um sistema interno de resposta rápida.
+
+IA e Desenvolvimento: Uso da API de Chat Completions do OpenAI para processar a pergunta do usuário e retornar uma resposta baseada unicamente no contexto da FAQ fornecida (atuação como um Assistente de IA focado). APIs REST / Integração: Demonstra a capacidade de integrar serviços externos (como a OpenAI) via Python, uma habilidade essencial para trabalhar com webhooks, n8n e outras automações. Python: Linguagem primária para o desenvolvimento do backend da aplicação.
